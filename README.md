@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0027-remove-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0018-4sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Math
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sudeshnapradhan04/DSA_PRACTICE/tree/master/0027-remove-element) |
 ## String
